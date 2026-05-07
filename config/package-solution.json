@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "projet-liste-dynamique-client-side-solution",
+    "id": "e4404521-9825-4132-ae9c-a6d558231794",
+    "version": "1.0.0.0",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.21.1"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "projet-liste-dynamique description"
+      },
+      "longDescription": {
+        "default": "projet-liste-dynamique description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "projet-liste-dynamique Feature",
+        "description": "The feature that activates elements of the projet-liste-dynamique solution.",
+        "id": "56078eee-dbac-44cc-9187-5b5f0df22994",
+        "version": "1.0.0.0"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/projet-liste-dynamique.sppkg"
+  }
+}

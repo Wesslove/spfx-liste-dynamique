@@ -1,0 +1,18 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "liste-dynamique-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/listeDynamique/ListeDynamiqueWebPart.js",
+          "manifest": "./src/webparts/listeDynamique/ListeDynamiqueWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {},
+  "localizedResources": {
+    "ListeDynamiqueWebPartStrings": "lib/webparts/listeDynamique/loc/{locale}.js"
+  }
+}

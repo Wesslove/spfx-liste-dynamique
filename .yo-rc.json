@@ -1,0 +1,18 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "22.21.1",
+    "sdksVersions": {},
+    "version": "1.21.1",
+    "libraryName": "projet-liste-dynamique",
+    "libraryId": "e4404521-9825-4132-ae9c-a6d558231794",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "projet-liste-dynamique",
+    "solutionShortDescription": "projet-liste-dynamique description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
