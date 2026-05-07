@@ -1,73 +1,77 @@
 # projet-liste-dynamique
 
-## Summary
+## Description
 
-Short summary on functionality and used technologies.
+Web part SharePoint Framework développé avec React qui affiche dynamiquement les éléments d'une liste SharePoint.
 
-[picture of the solution in action, if possible]
+Le composant récupère les éléments d’une liste spécifiée par son nom et l’URL du site, puis affiche les titres des tâches dans un rendu simple.
 
 ## Used SharePoint Framework Version
 
 ![version](https://img.shields.io/badge/version-1.21.1-green.svg)
 
-## Applies to
+## Prérequis
 
-- [SharePoint Framework](https://aka.ms/spfx)
-- [Microsoft 365 tenant](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/set-up-your-developer-tenant)
+- Node.js >= 22.14.0 et < 23.0.0
+- SharePoint Framework 1.21.1
+- Compte Microsoft 365 avec un site SharePoint
+- Liste SharePoint existante contenant au minimum le champ `Title`
 
-> Get your own free development tenant by subscribing to [Microsoft 365 developer program](http://aka.ms/o365devprogram)
+## Installation et exécution
 
-## Prerequisites
+1. Ouvrez une console dans le dossier du projet.
+2. Installez les dépendances:
+   - `npm install`
+3. Lancez le serveur de développement local SPFx:
+   - `gulp serve`
+4. Déployez ou packagez la solution si besoin:
+   - `gulp bundle --ship`
+   - `gulp package-solution --ship`
 
-> Any special pre-requisites?
+> Pour un développement local, `gulp serve` est suffisant si vous utilisez le Workbench SharePoint.
 
-## Solution
+## Utilisation
 
-| Solution    | Author(s)                                               |
-| ----------- | ------------------------------------------------------- |
-| folder name | Author details (name, company, twitter alias with link) |
+1. Ajoutez le web part `Liste Dynamique` à une page SharePoint.
+2. Ouvrez le volet de configuration du web part.
+3. Renseignez les propriétés:
+   - `Nom de la liste SharePoint` : titre exact de la liste à lire
+   - `URL du site SharePoint` : URL du site contenant la liste (laisser vide pour utiliser le site courant)
+4. Le web part affichera les éléments trouvés dans la liste.
 
-## Version history
+## Caractéristiques
 
-| Version | Date             | Comments        |
-| ------- | ---------------- | --------------- |
-| 1.1     | March 10, 2021   | Update comment  |
-| 1.0     | January 29, 2021 | Initial release |
+- Lecture des éléments d’une liste SharePoint via l’API REST
+- Affichage du champ `Title` de chaque élément
+- Support d’un site explicite ou du site courant
+- Message d’état pendant le chargement et quand la liste est vide
+
+## Structure du projet
+
+- `src/webparts/listeDynamique/ListeDynamiqueWebPart.ts` : web part SPFx
+- `src/webparts/listeDynamique/components/ListeDynamique.tsx` : composant React principal
+- `src/webparts/listeDynamique/components/IListeDynamiqueProps.ts` : interface des propriétés
+
+## Dépendances principales
+
+- `@microsoft/sp-core-library` 1.21.1
+- `@microsoft/sp-webpart-base` 1.21.1
+- `@microsoft/sp-property-pane` 1.21.1
+- `react` 17.0.1
+- `react-dom` 17.0.1
+
+## Historique des versions
+
+| Version | Date | Commentaires |
+| ------- | ---- | ------------ |
+| 0.0.1   | 2026  | Version initiale du projet |
 
 ## Disclaimer
 
 **THIS CODE IS PROVIDED _AS IS_ WITHOUT WARRANTY OF ANY KIND, EITHER EXPRESS OR IMPLIED, INCLUDING ANY IMPLIED WARRANTIES OF FITNESS FOR A PARTICULAR PURPOSE, MERCHANTABILITY, OR NON-INFRINGEMENT.**
 
----
+## Références
 
-## Minimal Path to Awesome
-
-- Clone this repository
-- Ensure that you are at the solution folder
-- in the command-line run:
-  - **npm install**
-  - **gulp serve**
-
-> Include any additional steps as needed.
-
-## Features
-
-Description of the extension that expands upon high-level summary above.
-
-This extension illustrates the following concepts:
-
-- topic 1
-- topic 2
-- topic 3
-
-> Notice that better pictures and documentation will increase the sample usage and the value you are providing for others. Thanks for your submissions advance.
-
-> Share your web part with others through Microsoft 365 Patterns and Practices program to get visibility and exposure. More details on the community, open-source projects and other activities from http://aka.ms/m365pnp.
-
-## References
-
-- [Getting started with SharePoint Framework](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/set-up-your-developer-tenant)
-- [Building for Microsoft teams](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/build-for-teams-overview)
-- [Use Microsoft Graph in your solution](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/web-parts/get-started/using-microsoft-graph-apis)
-- [Publish SharePoint Framework applications to the Marketplace](https://docs.microsoft.com/en-us/sharepoint/dev/spfx/publish-to-marketplace-overview)
-- [Microsoft 365 Patterns and Practices](https://aka.ms/m365pnp) - Guidance, tooling, samples and open-source controls for your Microsoft 365 development
+- [SharePoint Framework documentation](https://aka.ms/spfx)
+- [SPFx developer tenant setup](https://learn.microsoft.com/sharepoint/dev/spfx/set-up-your-developer-tenant)
+- [SPFx React web part overview](https://learn.microsoft.com/sharepoint/dev/spfx/web-parts/overview)

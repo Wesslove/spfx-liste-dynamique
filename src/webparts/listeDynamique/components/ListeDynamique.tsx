@@ -6,7 +6,7 @@ import { SPHttpClient, SPHttpClientResponse } from "@microsoft/sp-http";
 
 // Définition de l'interface pour les éléments de la liste
 interface Itache {
-  Id: number;
+  ID: number;
   Title: string;
 }
 
@@ -68,7 +68,7 @@ const ListeDynamique: React.FC<IListeDynamiqueProps> = ({context, listName, site
           {/* Affichage de la liste des tâches sous forme de liste non ordonnée */  }
 
           {items.map(item => (
-           <li key={item.Id}>{item.Title}</li>
+           <li key={item.ID}>{item.Title}</li>
           ))}
         </ul>
       ) : (
